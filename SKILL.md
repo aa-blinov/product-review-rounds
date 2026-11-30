@@ -8,7 +8,7 @@ description: |
   before/after quality report, or wants to keep improving a product in iterations instead of one big audit.
 license: MIT
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   display-name: Product Review Rounds
   short-description: Persona review loops that end in shipped fixes
 ---
@@ -146,6 +146,22 @@ of frames was thrown away, say so and why — an honest discard is worth more th
 - **Never report a round you cannot rebuild**: frames, build hash and installed version all in the report.
 - **Stop at the small batch.** A product that moves a little every round is reviewed every round; a
   product that moves a lot between rounds is reviewed once and abandoned.
+
+## What this cannot do
+
+Say this out loud in the first report, so nobody reads more into the numbers than they hold:
+
+- **A persona reads screens, not workflows.** Six frames catch wording, weight and placement; they miss the
+  third step of a task, the state after an error, the thing that takes four clicks. Pair rounds with a real
+  task test when the product has flows that matter.
+- **A persona cannot feel speed.** «Fast» is a judgement about waiting that shows in a frame only as a
+  spinner. Measure timings separately and paste them into the report.
+- **Simulated readers agree with their own briefs.** Six briefs give six points of view, not a sample of
+  users: frequency across them orders priorities, it does not measure demand.
+- **The scores are ordinal.** 8 against 8,2 is noise; 6,7 → 8,0 over three rounds is a signal. Compare
+  rounds of the same series, never two products.
+- **It cannot find what no brief asks about.** A missing feature nobody expected stays missing until a
+  person asks for it. Rounds polish what exists; they do not invent the product.
 
 ## Support files
 

@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.2 — 2026-11-30
+
+### Added
+
+- «What this cannot do»: screens are not workflows, a reader cannot feel speed, simulated readers agree with
+  their own briefs, the scores are ordinal, and rounds polish what exists instead of inventing what is
+  missing. A method that does not name its limits gets asked for more than it holds.
+
 ## 1.0.1 — 2026-11-30
 
 ### Changed

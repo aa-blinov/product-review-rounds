@@ -73,6 +73,12 @@ The rules that keep a round honest, in short:
 
 The full text is in [`SKILL.md`](SKILL.md).
 
+## What it cannot do
+
+A persona reads screens, not workflows; it cannot feel speed, and six briefs are six points of view rather
+than a sample of users. The scores are ordinal: compare rounds of one series, never two products. The skill
+says all of this in its own section, so the first report does not promise more than the method holds.
+
 ## Repository layout
 
 ```
