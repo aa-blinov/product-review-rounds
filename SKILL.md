@@ -8,7 +8,7 @@ description: |
   before/after quality report, or wants to keep improving a product in iterations instead of one big audit.
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   display-name: Product Review Rounds
   short-description: Persona review loops that end in shipped fixes
 ---
@@ -46,6 +46,20 @@ The personas can only judge what is in front of them, so the stand decides the r
   half-finished states, a theme the last test set. If the screenshot job shares a backend with the test
   suite, run it alone.
 - **Keep the frames.** `round-01/`, `round-02/`… so a later round can be compared and a claim checked.
+
+### When the product has no phone
+
+The rubric keeps its six names, because the history is only worth something if the question never moves.
+The two host-bound scales are then read as the narrowest place the product is used:
+
+| Product | `phone` means | `beautiful` means |
+| --- | --- | --- |
+| CLI or TUI | a terminal at 80×24, and at 120×40 | the output reads like a tool a person trusts |
+| Library or API | the docs' first screen and the text of an error | the code needed to get started |
+| Export or print | one A4 or Letter page | the page holds up next to the app |
+
+If a scale truly does not apply — a headless service has no phone — score it anyway and say in the verdict
+what you scored instead. Dropping a scale breaks the comparison for every later round.
 
 ### 1. Round — six readers, one rubric, no code
 

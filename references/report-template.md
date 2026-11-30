@@ -2,9 +2,12 @@
 
 ## Filled example
 
+The example comes from a desktop notes app with a phone view. The shape is what matters, not the nouns:
+put your own product, your own build and your own version in the same places.
+
 ```markdown
-Round eleven ran on 1.24.5 (build bc485a8). The app is installed at /Applications/Monos.app, health 200.
-Frames: /tmp/ux-review-15.
+Round eleven ran on 1.24.5 (build bc485a8). The app was installed, and it answered its own health check.
+Frames: /tmp/review-15.
 
 | persona | understandable | beautiful | phone | fast | trust | stay |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -19,15 +22,16 @@ Frames: /tmp/ux-review-15.
 
 «Stay» across rounds: 5,2 → 5,8 → 5,5 → 6,5 → 6,8 → 6,7 → 7,2 → 8,0 → 8,2.
 
-Fixed this round: the note opens at ~74 characters instead of a hundred; the folder line on a phone is
-underlined with an arrow, so it reads as a way in; Settings copies the folder path on any screen.
+Fixed this round: a long text opens at ~74 characters instead of a hundred; the line that says where the
+files live is underlined with an arrow on the narrow screen, so it reads as a way in; the same path can be
+copied from Settings.
 
-Not verifiable by the personas: the phone's «Show in Finder» they saw belongs to the desktop shell we
-stand in for — on a real phone the control is absent.
+Not verifiable by the personas: the «Show in Finder» they saw on the phone belongs to the desktop shell we
+stand in for. On a real phone the control is absent, and the report says so instead of counting it.
 
-Queued for round twelve, by frequency: the palette still reads as a list of links (2); the desktop note
-footer is ten items in a row while the phone already uses icons (3); the marked Settings tab does not
-match the screen (3, third round).
+Queued for round twelve, by frequency: the command palette reads as a list of links (2); the footer of a
+document is ten items in a row while the narrow screen already uses icons (3); the marked section of
+Settings does not match the screen (3, third round).
 ```
 
 ## Empty skeleton

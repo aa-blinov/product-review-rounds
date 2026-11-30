@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.1 — 2026-11-30
+
+### Changed
+
+- The report example no longer names the product it was extracted from: the shape is the lesson, the nouns
+  are not. It also says out loud that the example came from a notes app.
+- `SKILL.md` and `references/personas.md` explain how the two host-bound scales read when the product has no
+  phone: a terminal at 80×24 for a TUI, the first screen of the docs for a library, one page for an export.
+
 ## 1.0.0 — 2026-11-30
 
 ### Added

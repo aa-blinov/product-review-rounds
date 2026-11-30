@@ -72,6 +72,11 @@ round one and round ten.
 `stay` is the headline: it is the only scale that mixes everything a person actually weighs, and it is
 the one to trace across rounds.
 
+When the product is not a phone app, the two host-bound scales keep their names and change their host:
+`phone` is a terminal at 80×24 for a TUI, the first screen of the docs for a library; `beautiful` is how
+the output or the page reads. Renaming a scale mid-series is the one thing that is not allowed.
+
+
 ## The round brief
 
 Send this shape every round, filling the brackets. Keep it short: the persona reads the frames, not a
