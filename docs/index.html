@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product Review Rounds — an agent skill for reviews that end in shipped fixes</title>
+<meta name="description" content="A skill for coding agents: six personas judge the same screens twice on one rubric, complaints are triaged by frequency, and every round ends in a gated release and a report with deltas.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:title" content="Product Review Rounds">
+<meta property="og:description" content="Persona review loops that end in shipped fixes, not in a document.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%231c1a17'/><circle cx='16' cy='16' r='6' fill='none' stroke='%23f4ecdf' stroke-width='2'/><circle cx='16' cy='16' r='1.6' fill='%23f4ecdf'/></svg>">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="top__name" href="./">Product Review Rounds</a>
+  <nav class="top__links" aria-label="Repository">
+    <a href="https://github.com/aa-blinov/product-review-rounds">GitHub</a>
+    <a href="https://github.com/aa-blinov/product-review-rounds/blob/main/SKILL.md">SKILL.md</a>
+    <a href="#install">Install</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <p class="eyebrow">Agent skill · MIT · Markdown</p>
+    <h1>Reviews that end in<br>shipped fixes</h1>
+    <p class="lede">
+      Most design reviews end in a document: six opinions, a slide, nothing changed. This skill is the loop
+      that ends in a release — six personas judge the same screens twice on one rubric, complaints are
+      triaged by frequency, and every round closes with gates, a release and a report with deltas.
+    </p>
+    <p class="cta">
+      <a class="button button--solid" href="#install">Install the skill</a>
+      <a class="button" href="#loop">Read the loop</a>
+    </p>
+    <p class="workswith">Works with Vibe, Claude Code, and any host that reads Agent Skills</p>
+  </section>
+
+  <section id="loop" class="section">
+    <h2><span class="num">01</span> The loop</h2>
+    <p class="section__lede">One pass is one round. A round without a release is a survey; a release without a round is a guess.</p>
+
+    <ol class="steps">
+      <li class="step">
+        <h3>Stand</h3>
+        <p>A believable dataset, a frame of every screen a complaint could be about, one locale, one theme, one set of window sizes. Stub the platform — never the data.</p>
+      </li>
+      <li class="step">
+        <h3>Round</h3>
+        <p>Six independent readers on the same rubric, each naming the frame behind a claim. They score; they do not edit code.</p>
+      </li>
+      <li class="step">
+        <h3>Triage</h3>
+        <p>Every complaint lands in one of five buckets: real defect, evidence failure, stand artifact, taste, product rule. Frequency decides what moves.</p>
+      </li>
+      <li class="step">
+        <h3>Fix a batch</h3>
+        <p>Two to four items, each traceable to a complaint and to the rule it does not break.</p>
+      </li>
+      <li class="step">
+        <h3>Gate</h3>
+        <p>The product's own checks, on the build the round will be reported on. A round is reported only on a green tree.</p>
+      </li>
+      <li class="step">
+        <h3>Release</h3>
+        <p>Version, changelog written as <em>what was wrong → what it is now</em>, artefact built and installed.</p>
+      </li>
+      <li class="step">
+        <h3>Report</h3>
+        <p>Scores, deltas against the last round, the history of the headline metric, what was fixed, what could not be verified, and what is queued.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section" id="rubric">
+    <h2><span class="num">02</span> Six scales, every round</h2>
+    <p class="section__lede">Numbers are comparable only if the question never moves.</p>
+
+    <div class="table-wrap">
+      <table class="rubric">
+        <caption class="visually-hidden">The scoring rubric: six scales and what each one asks</caption>
+        <thead>
+          <tr><th scope="col">Scale</th><th scope="col">The question</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">understandable</th><td>Could I start without guessing what this word means?</td></tr>
+          <tr><th scope="row">beautiful</th><td>Would I screenshot it?</td></tr>
+          <tr><th scope="row">phone</th><td>Does it work at 390&nbsp;px, with a thumb?</td></tr>
+          <tr><th scope="row">fast</th><td>Did I wait and lose the thread?</td></tr>
+          <tr><th scope="row">trust</th><td>Would I keep my work here?</td></tr>
+          <tr><th scope="row">stay</th><td>Would I miss it if it were gone?</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note"><strong>stay</strong> is the headline: the only scale that mixes everything a person actually weighs.</p>
+  </section>
+
+  <section class="section" id="readers">
+    <h2><span class="num">03</span> Six readers, one spread</h2>
+    <p class="section__lede">
+      Fewer cannot show frequency, more repeats the same three complaints. The spread is what turns a review
+      into a list of priorities.
+    </p>
+
+    <ul class="readers">
+      <li><h3>Novice</h3><p>Learns by tapping. Sees unknown words and buttons with no word.</p></li>
+      <li><h3>Writer</h3><p>Writes for hours. Sees measure, leading, the line that never ends.</p></li>
+      <li><h3>Developer</h3><p>Lives in shortcuts. Sees hidden keys and unclear states.</p></li>
+      <li><h3>Designer</h3><p>Reviews interfaces for a living. Sees two styles for one action.</p></li>
+      <li><h3>Skeptic</h3><p>Trusts nothing by default. Asks where the files are and what leaves the machine.</p></li>
+      <li><h3>Founder</h3><p>Decides whether to adopt. Sees time to first value and one-tap paths.</p></li>
+    </ul>
+  </section>
+
+  <section class="section" id="honest">
+    <h2><span class="num">04</span> What keeps a round honest</h2>
+
+    <div class="two-col">
+      <ul class="rules">
+        <li>A fix nobody can see is scored as missing. If a section is behind a scroll, shoot it as its own frame.</li>
+        <li>Test runs pollute a stand: hundreds of generated records, a theme the last test set. Shoot on a clean one, in its own run.</li>
+        <li>Same rubric, same locale, same theme, same widths, every round. Changing any of them resets the history.</li>
+        <li>A verdict with no evidence is a mood.</li>
+        <li>«I can't see it» is evidence of invisibility, not of a bad build. Re-shoot before you argue.</li>
+        <li>Contradiction between readers is a design decision. Pick, and write down why.</li>
+        <li>Regressions get their own line, even when the average rises.</li>
+        <li>Stop at the small batch: a product that moves a little every round is reviewed every round.</li>
+      </ul>
+
+      <div class="buckets">
+        <h3>Triage, then act</h3>
+        <table>
+          <caption class="visually-hidden">Five buckets and what to do with each</caption>
+          <tbody>
+            <tr><th scope="row">Real defect</th><td>Names a screen, reproduces. Fix now if ≥3 readers or a repeat between rounds.</td></tr>
+            <tr><th scope="row">Evidence failure</th><td>«It isn't there». Re-shoot or re-explain.</td></tr>
+            <tr><th scope="row">Stand artifact</th><td>Seeded content, temp path, harness stub. Say so; do not code around it.</td></tr>
+            <tr><th scope="row">Taste</th><td>One reader's ideal against another's. Record it.</td></tr>
+            <tr><th scope="row">Product rule</th><td>Would break a written rule. Owner decides.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="install">
+    <h2><span class="num">05</span> Install</h2>
+    <p class="section__lede">The skill is a directory of Markdown. Put it where your agent looks for skills.</p>
+
+    <div class="install">
+      <div class="install__row">
+        <span class="install__label">Vibe, and anything on <code>.agents</code></span>
+        <div class="code">
+          <pre><code id="cmd-agents">git clone https://github.com/aa-blinov/product-review-rounds.git
+cd product-review-rounds &amp;&amp; ./install.sh</code></pre>
+          <button class="copy" type="button" data-copy="cmd-agents">Copy</button>
+        </div>
+      </div>
+
+      <div class="install__row">
+        <span class="install__label">Claude Code</span>
+        <div class="code">
+          <pre><code id="cmd-claude">cd product-review-rounds &amp;&amp; ./install.sh --claude</code></pre>
+          <button class="copy" type="button" data-copy="cmd-claude">Copy</button>
+        </div>
+      </div>
+
+      <div class="install__row">
+        <span class="install__label">Anywhere else</span>
+        <div class="code">
+          <pre><code id="cmd-any">cp -R product-review-rounds ~/skills/product-review-rounds</code></pre>
+          <button class="copy" type="button" data-copy="cmd-any">Copy</button>
+        </div>
+      </div>
+    </div>
+
+    <p class="note">
+      No build step, no dependency, no network at run time: three Markdown files and a shell script.
+    </p>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <p class="foot__left">MIT · made for agents that ship</p>
+  <p class="foot__right">
+    <a href="https://github.com/aa-blinov/product-review-rounds">Repository</a>
+    <a href="https://github.com/aa-blinov/product-review-rounds/blob/main/references/personas.md">Personas</a>
+    <a href="https://github.com/aa-blinov/product-review-rounds/blob/main/references/report-template.md">Report</a>
+  </p>
+</footer>
+
+<script>
+  // Copy buttons: a landing page for a skill is read by people who then run a command. navigator.clipboard
+  // is missing on non-secure origins and in older browsers, so the fallback selects the text and says so.
+  for (const button of document.querySelectorAll('.copy')) {
+    button.addEventListener('click', async () => {
+      const source = document.getElementById(button.dataset.copy);
+      const text = source ? source.textContent : '';
+      try {
+        await navigator.clipboard.writeText(text);
+        button.textContent = 'Copied';
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(source);
+        const selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        button.textContent = 'Selected';
+      }
+      setTimeout(() => { button.textContent = 'Copy'; }, 1600);
+    });
+  }
+</script>
+</body>
+</html>
