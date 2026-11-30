@@ -1,0 +1,24 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  skill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Check the skill, its references and the landing page
+        run: node scripts/validate.mjs
+      - name: Check the installer copies the whole skill
+        run: |
+          ./install.sh --dir "$RUNNER_TEMP/skills"
+          test -f "$RUNNER_TEMP/skills/product-review-rounds/SKILL.md"
+          test -f "$RUNNER_TEMP/skills/product-review-rounds/references/personas.md"
+          test -f "$RUNNER_TEMP/skills/product-review-rounds/references/report-template.md"

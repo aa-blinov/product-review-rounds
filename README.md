@@ -81,7 +81,10 @@ references/personas.md         roles, rubric, round brief
 references/report-template.md  the report skeleton
 docs/                          the landing page (GitHub Pages)
 install.sh                     copies the skill into an agent's skills directory
+scripts/validate.mjs           checks the skill before it ships (CI runs it)
 ```
+
+The landing page is https://aa-blinov.github.io/product-review-rounds/
 
 ## Licence
 
